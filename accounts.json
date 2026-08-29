@@ -1,0 +1,12 @@
+{
+  "12345": {
+    "pin": "1234",
+    "balance": 1900.0,
+    "locked": false
+  },
+  "67890": {
+    "pin": "5678",
+    "balance": 2500.0,
+    "locked": false
+  }
+}

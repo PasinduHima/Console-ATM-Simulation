@@ -1,0 +1,28 @@
+{
+  "12345": [
+    {
+      "date": "2026-08-29 12:07:08",
+      "type": "Withdrawal",
+      "amount": 1000.0,
+      "balance": 1900.0
+    },
+    {
+      "date": "2025-08-17 00:44:03",
+      "type": "Withdrawal",
+      "amount": 100.0,
+      "balance": 2900.0
+    },
+    {
+      "date": "2025-08-17 00:33:21",
+      "type": "Withdrawal",
+      "amount": 300.0,
+      "balance": 3000.0
+    },
+    {
+      "date": "2025-08-17 00:32:50",
+      "type": "Deposit",
+      "amount": 2300.0,
+      "balance": 3300.0
+    }
+  ]
+}
